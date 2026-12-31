@@ -4,35 +4,47 @@ import { Github, Linkedin, Mail, FileDown, ExternalLink, MapPin, Moon, Sun, Code
 
 const PROFILE = {
   name: "Andrew Miller",
-  title: "Full‑Stack Web Developer",
+  title: "Full-Stack Software Engineer",
   location: "Sacramento, CA (Remote)",
   email: "andrew.nickolas.miller@gmail.com",
-  phone: "(916) 500-7374",
+  phone: "(843) 864-9508",
   linkedin: "https://www.linkedin.com/in/miller-dev",
   github: "https://github.com/andrew-n-miller",
   resumeUrl: "https://pub-389d99b423884e7eb35f407965fa8f32.r2.dev/Andrew%20Miller%20Resume%202025.pdf",
-  };
+};
 
 const SKILLS = [
   { label: "Java", icon: <Code2 className="h-5 w-5" /> },
   { label: "Python", icon: <Code2 className="h-5 w-5" /> },
   { label: "JavaScript", icon: <Code2 className="h-5 w-5" /> },
   { label: "React", icon: <Code2 className="h-5 w-5" /> },
-  { label: "HTML/CSS", icon: <Code2 className="h-5 w-5" /> },
+  { label: "HTML5/CSS3", icon: <Code2 className="h-5 w-5" /> },
+  { label: "Struts 2.0", icon: <Code2 className="h-5 w-5" /> },
+  { label: "Apache NiFi", icon: <Server className="h-5 w-5" /> },
   { label: "PostgreSQL", icon: <Server className="h-5 w-5" /> },
+  { label: "MS SQL Server", icon: <Server className="h-5 w-5" /> },
   { label: "REST APIs", icon: <Server className="h-5 w-5" /> },
   { label: "AWS", icon: <Cloud className="h-5 w-5" /> },
   { label: "Docker", icon: <Cloud className="h-5 w-5" /> },
   { label: "Kubernetes", icon: <Cloud className="h-5 w-5" /> },
+  { label: "Git / SVN", icon: <Code2 className="h-5 w-5" /> },
+  { label: "Jenkins", icon: <Server className="h-5 w-5" /> },
+  { label: "Jira", icon: <Code2 className="h-5 w-5" /> },
+  { label: "Linux / Bash", icon: <Server className="h-5 w-5" /> },
+  { label: "Windows / PowerShell", icon: <Server className="h-5 w-5" /> },
+  { label: "VMware", icon: <Server className="h-5 w-5" /> },
+  { label: "WebLogic", icon: <Server className="h-5 w-5" /> },
   { label: "SonarQube", icon: <Shield className="h-5 w-5" /> },
-  { label: "Linux/Bash", icon: <Shield className="h-5 w-5" /> },
+  { label: "RMF / DISA STIGs", icon: <Shield className="h-5 w-5" /> },
+  { label: "Tenable Security Center", icon: <Shield className="h-5 w-5" /> },
+  { label: "Automated Testing", icon: <Code2 className="h-5 w-5" /> },
 ];
 
 const PROJECTS = [
   {
     name: "DOEHRS Web Application Enhancements",
     desc:
-      "Maintained and enhanced a Struts 2.0 Java web app used by hundreds of users; implemented new features, improved performance, and reduced bug backlog by ~30% through tighter QA collaboration.",
+      "Develop and sustain mission-critical Java web application capabilities for DHA users, improving platform stability and performance through root-cause analysis, feature development, and close collaboration with database and test engineering teams.",
     stack: ["Java", "Struts 2.0", "JavaScript", "PostgreSQL", "SVN"],
     links: [
       { href: "#", label: "Case Study" },
@@ -41,7 +53,7 @@ const PROJECTS = [
   {
     name: "Data Integration Pipelines",
     desc:
-      "Built 6+ data integrations enabling real‑time ingest/egress across enterprise systems, exposing secure RESTful endpoints and cutting manual handling by ~40%.",
+      "Developed six data integrations to automate ingest and egress pipelines across enterprise systems using Apache NiFi, Java, Bash, and RESTful APIs.",
     stack: ["Apache NiFi", "Java", "Bash", "REST"],
     links: [
       { href: "#", label: "Architecture" },
@@ -62,12 +74,22 @@ const PROJECTS = [
 const EXPERIENCE = [
   {
     role: "Software Developer",
-    company: "B.E.A.T LLC",
-    time: "Oct 2023 – Present",
+    company: "Frontier Strategies LLC",
+    time: "Feb 2026 – Present",
     bullets: [
-      "Enhanced DOEHRS web app (Java, Struts 2.0, JS, PostgreSQL) improving reliability and user experience.",
-      "Delivered features from user stories and fixed production bugs, accelerating release cadence.",
-      "Partnered with QA/DB teams and used SVN for versioning + demos to stakeholders.",
+      "Develop and sustain mission-critical Java capabilities for the Defense Occupational and Environmental Health Readiness System (DOEHRS) supporting DHA users.",
+      "Improve platform stability and performance through root-cause analysis and complex feature development within Agile/Scrum cycles.",
+      "Collaborate with stakeholders, database engineers, and test teams to integrate code into the enterprise architecture while adhering to production and release standards.",
+    ],
+  },
+  {
+    role: "Software Developer",
+    company: "B.E.A.T LLC",
+    time: "Oct 2023 – Aug 2025",
+    bullets: [
+      "Developed and sustained mission-critical Java capabilities for DOEHRS supporting DHA users.",
+      "Investigated application defects and delivered production fixes, enhancements, and architectural improvements through Agile sprint cycles.",
+      "Streamlined QA and release cycles with database and test engineering teams, improving deployment frequency and reliability.",
     ],
   },
   {
@@ -75,9 +97,11 @@ const EXPERIENCE = [
     company: "NIWC Atlantic",
     time: "Dec 2022 – Oct 2023",
     bullets: [
-      "Led a 3‑person team to deliver patches across embedded and enterprise systems, increasing uptime ~20%.",
-      "Drove accreditation timelines and stakeholder communication for secure web services.",
-      "Applied vulnerability management to strengthen system resilience.",
+      "Led a three-member software integration team developing patches, coordinating builds, and supporting releases for an enterprise software-defined radio system.",
+      "Supported IV&V activities with the PMO, investigating defects, providing technical support, and verifying software readiness.",
+      "Maintained disaster-recovery and configuration-management documentation in CMPro to support controlled releases and operational continuity.",
+      "Championed secure software decisions to mitigate vulnerabilities and increase system resilience.",
+      "Coordinated developers, cybersecurity personnel, testers, and system administrators throughout the release lifecycle and reported technical status to stakeholders.",
     ],
   },
   {
@@ -85,9 +109,9 @@ const EXPERIENCE = [
     company: "NIWC Atlantic",
     time: "Mar 2020 – Dec 2022",
     bullets: [
-      "Developed 6+ data integrations (NiFi, Java, Bash, REST) reducing manual ops ~40%.",
-      "Improved code quality via SonarQube and enhanced automated tests for safer releases.",
-      "Mentored ~5 junior devs on pipelines, API design, and Linux.",
+      "Developed six data integrations (Apache NiFi, Java, Bash, RESTful APIs) to automate ingest and egress pipelines.",
+      "Conducted code reviews with SonarQube, identifying security risks and improving maintainability.",
+      "Enhanced automated testing procedures, reducing release errors and improving CI/CD reliability.",
     ],
   },
   {
@@ -95,9 +119,9 @@ const EXPERIENCE = [
     company: "NIWC Atlantic",
     time: "Dec 2018 – Mar 2020",
     bullets: [
-      "Reduced attack surface ~86% using Tenable Security Center + STIGs.",
-      "Produced RMF artifacts (POA&Ms, SSP) to support accreditation for Marine Corps projects.",
-      "Monitored threats and implemented mitigations for stack security.",
+      "Assessed and hardened systems using Tenable Security Center and DISA STIG checklists, reducing the identified attack surface by 86%.",
+      "Supported the DoD RMF lifecycle with POA&Ms, System Security Plans, security-control evidence, disaster-recovery plans, and configuration-management documentation.",
+      "Monitored emerging cybersecurity threats and implemented countermeasures to protect system confidentiality, integrity, and availability.",
     ],
   },
 ];
@@ -189,8 +213,10 @@ export default function Portfolio() {
               Building secure, scalable web apps.
             </h1>
             <p className="mt-4 text-lg text-zinc-600 dark:text-zinc-400">
-              I’m a full‑stack developer with 6+ years of experience across Java, Python, and JavaScript—focused on
-              clean architecture, robust APIs, and cloud‑native delivery.
+              I’m a full-stack software engineer with 7+ years of experience developing, integrating, securing,
+              and sustaining mission-critical DHA and DoD systems. Currently a Software Developer at Frontier
+              Strategies LLC, I specialize in enterprise Java applications, Tier III troubleshooting, Agile
+              delivery, and secure production releases.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <a
@@ -225,11 +251,11 @@ export default function Portfolio() {
               initial={{ opacity: 0, y: 8 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ delay: i * 0.03 }}
+              transition={{ delay: Math.min(i, 11) * 0.03 }}
               className="flex items-center gap-2 rounded-2xl border border-zinc-200 dark:border-zinc-800 px-3 py-2"
             >
-              {s.icon}
-              <span className="text-sm font-medium">{s.label}</span>
+              <span className="shrink-0">{s.icon}</span>
+              <span className="min-w-0 break-words text-sm font-medium">{s.label}</span>
             </motion.div>
           ))}
         </div>
@@ -274,7 +300,7 @@ export default function Portfolio() {
       <Section id="experience" title="Experience">
         <div className="space-y-6">
           {EXPERIENCE.map((e) => (
-            <div key={e.role} className="rounded-2xl border border-zinc-200 dark:border-zinc-800 p-5">
+            <div key={`${e.company}-${e.role}-${e.time}`} className="rounded-2xl border border-zinc-200 dark:border-zinc-800 p-5">
               <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
                 <h3 className="text-lg font-semibold">{e.role} · {e.company}</h3>
                 <span className="text-sm text-zinc-600 dark:text-zinc-400">{e.time}</span>
@@ -284,6 +310,17 @@ export default function Portfolio() {
                   <li key={i}>{b}</li>
                 ))}
               </ul>
+            </div>
+          ))}
+        </div>
+      </Section>
+
+      {/* EDUCATION & CERTIFICATIONS */}
+      <Section id="education" title="Education & Certifications">
+        <div className="grid sm:grid-cols-2 gap-3">
+          {EDUCATION.map((e) => (
+            <div key={e.label} className="rounded-2xl border border-zinc-200 dark:border-zinc-800 px-4 py-3 text-sm font-medium">
+              {e.label}
             </div>
           ))}
         </div>
@@ -309,10 +346,10 @@ export default function Portfolio() {
           <div className="rounded-2xl border border-dashed border-zinc-300 dark:border-zinc-800 p-6 text-sm">
             <p className="font-medium">Quick facts</p>
             <ul className="mt-2 space-y-2 text-zinc-600 dark:text-zinc-400">
-              <li className="flex items-center gap-2"><Code2 className="h-4 w-4" /> 6+ years software development</li>
+              <li className="flex items-center gap-2"><Code2 className="h-4 w-4" /> 7+ years of software and cybersecurity experience</li>
               <li className="flex items-center gap-2"><Server className="h-4 w-4" /> REST APIs, PostgreSQL, CI/CD</li>
               <li className="flex items-center gap-2"><Cloud className="h-4 w-4" /> AWS, Docker, Kubernetes</li>
-              <li className="flex items-center gap-2"><Shield className="h-4 w-4" /> Security‑minded engineering</li>
+              <li className="flex items-center gap-2"><Shield className="h-4 w-4" /> CompTIA Security+ certified</li>
             </ul>
           </div>
         </div>
