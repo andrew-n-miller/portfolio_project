@@ -10,7 +10,7 @@ const PROFILE = {
   phone: "(843) 864-9508",
   linkedin: "https://www.linkedin.com/in/miller-dev",
   github: "https://github.com/andrew-n-miller",
-  resumeUrl: "https://pub-389d99b423884e7eb35f407965fa8f32.r2.dev/Andrew%20Miller%20Resume%202025.pdf",
+  resumeUrl: "https://pub-389d99b423884e7eb35f407965fa8f32.r2.dev/Andrew%20Miller%20Resume%202026.pdf",
 };
 
 const SKILLS = [
