@@ -10,6 +10,7 @@ const PROFILE = {
   phone: "(843) 864-9508",
   linkedin: "https://www.linkedin.com/in/miller-dev",
   github: "https://github.com/andrew-n-miller",
+  photoUrl: "https://pub-389d99b423884e7eb35f407965fa8f32.r2.dev/My%20Portfolio%20Picture.webp",
   resumeUrl: "https://pub-389d99b423884e7eb35f407965fa8f32.r2.dev/Andrew%20Miller%20Resume%202026.pdf",
 };
 
@@ -199,7 +200,7 @@ export default function Portfolio() {
 
       {/* HERO */}
       <section id="home" className="relative overflow-hidden">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-20 sm:pt-24 sm:pb-28">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-20 sm:pt-20 sm:pb-28 grid items-center gap-8 md:grid-cols-[minmax(0,1fr)_auto] lg:gap-16">
           <motion.div
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
@@ -237,6 +238,22 @@ export default function Portfolio() {
               >
                 <Mail className="h-4 w-4" /> Contact
               </a>
+            </div>
+          </motion.div>
+          <motion.div
+            initial={{ opacity: 0, scale: 0.98 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.6 }}
+            className="order-first md:order-last justify-self-center"
+          >
+            <div className="w-44 h-44 sm:w-56 sm:h-56 md:w-60 md:h-60 lg:w-80 lg:h-80 rounded-full overflow-hidden border-4 border-white dark:border-zinc-800 shadow-lg ring-1 ring-zinc-200 dark:ring-zinc-700">
+              <img
+                src={PROFILE.photoUrl}
+                alt={`Portrait of ${PROFILE.name}`}
+                width={2048}
+                height={1365}
+                className="w-full h-full object-cover object-[56%_center] scale-[1.45] origin-[50%_38%]"
+              />
             </div>
           </motion.div>
         </div>
